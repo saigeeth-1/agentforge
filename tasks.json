@@ -1,0 +1,22 @@
+{
+  "palindrome": {
+    "task": "Write is_palindrome(s) that ignores case, spaces and punctuation.",
+    "tests": "assert is_palindrome(\"A man, a plan, a canal: Panama\")\nassert not is_palindrome(\"hello\")\nassert is_palindrome(\"\")"
+  },
+  "anagram": {
+    "task": "Write is_anagram(a, b) that ignores case and spaces.",
+    "tests": "assert is_anagram(\"Dormitory\", \"Dirty room\")\nassert not is_anagram(\"abc\", \"abd\")"
+  },
+  "fizzbuzz": {
+    "task": "Write fizzbuzz(n) returning a list of strings from 1 to n.",
+    "tests": "assert fizzbuzz(5) == [\"1\", \"2\", \"Fizz\", \"4\", \"Buzz\"]\nassert fizzbuzz(15)[-1] == \"FizzBuzz\""
+  },
+  "primes": {
+    "task": "Write primes(n) returning all prime numbers up to and including n.",
+    "tests": "assert primes(10) == [2, 3, 5, 7]\nassert primes(1) == []\nassert primes(13)[-1] == 13"
+  },
+  "brackets": {
+    "task": "Write balanced(s) that checks whether (), [] and {} are correctly nested.",
+    "tests": "assert balanced(\"{[()]}\")\nassert not balanced(\"([)]\")\nassert not balanced(\"(\")"
+  }
+}

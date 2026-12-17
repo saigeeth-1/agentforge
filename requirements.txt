@@ -1,0 +1,6 @@
+ollama
+langgraph
+networkx
+mcp<2
+fastapi
+uvicorn
